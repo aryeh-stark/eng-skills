@@ -1,3 +1,9 @@
+> **This is a fork.** `eng-skills` is a fork of [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT). Install the fork in Claude Code with:
+>
+> `/plugin install eng-skills --marketplace aryeh-stark/eng-skills`
+>
+> The install commands below install the original.
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>
